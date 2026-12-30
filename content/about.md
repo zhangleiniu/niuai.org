@@ -17,7 +17,7 @@ title: "About"
     This platform allows students to practice presenting, but its value goes far beyond presentation skills. Preparing a talk encourages deep learning of a subject, and delivering it provides a chance to test your understanding. Presentations also foster academic collaboration by helping participants understand each other’s work and explore potential partnerships. Most importantly, they promote discussion, sparking new ideas and expanding perspectives.
 - **Research Projects**: Collaborative projects exploring AI applications and innovative research across disciplines.
 - **Community Building**: We cultivate a supportive environment for learning, discussion, and networking.
-- **Educational Outreach**: Extending AI/ML education beyond the university, inspiring the next generation of learners.y
+- **Educational Outreach**: Extending AI/ML education beyond the university, inspiring the next generation of learners.
 
 ## Leadership & Participation
 
