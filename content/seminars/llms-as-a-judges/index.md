@@ -4,7 +4,7 @@ date: 2025-03-28
 draft: false
 tags: ["Survey", "LLM"]
 author: "Miftahul Jannat Mokarrama"
-description: "Survey on LLMs as a Judges"
+description: "Survey on LLMs as Judges"
 cover:
     image: "title.jpeg"
     relative: false

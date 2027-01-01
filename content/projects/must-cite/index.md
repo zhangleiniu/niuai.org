@@ -13,7 +13,7 @@ cover:
 
 **mustcite.com** is a search engine for research papers that I built to support my own research workflow.
 
-🔗 Live Demo: https://mustcite.com/ or http://rider.cs.niu.edu/ (NIU campus access only)
+🔗 Live Demo: https://mustcite.com/
 
 ---
 
