@@ -1,5 +1,5 @@
 ---
-title: "Anatomy of an Autonomous AI Agent: Frame Frameworks to OS"
+title: "Anatomy of an Autonomous AI Agent: From Frameworks to OS"
 date: 2026-03-27
 draft: false
 tags: ["AI Agents", "System Architecture", "OpenClaw"]

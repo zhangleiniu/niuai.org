@@ -1,5 +1,5 @@
 ---
-title: "LLMs as a Judges"
+title: "LLMs as Judges"
 date: 2025-03-28
 draft: false
 tags: ["Survey", "LLM"]

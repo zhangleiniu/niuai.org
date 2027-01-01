@@ -1,5 +1,5 @@
 ---
-title: "Deep Learning and Foundation Models for Earth and Planetary Sciencess"
+title: "Deep Learning and Foundation Models for Earth and Planetary Sciences"
 date: 2026-04-10
 draft: false
 tags: ["Research", "Foundation Model"]
